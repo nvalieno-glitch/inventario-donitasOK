@@ -40,9 +40,9 @@ def ejecutar_consulta(sql, parametros=(), traer_datos=False):
         conexion.close()
 
 
-def crear_tabla_donitas():
+def crear_tabla():
     """
-    Crea la tabla donitas si no existe.
+    Crea la tabla
     """
 
     sql = """
